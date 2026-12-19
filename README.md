@@ -1,6 +1,6 @@
 # Improved-Aio-software-for-Thunder
 ## Overview
-An ultra-lightweight, real-time AIO display utility built in **Rust**. It streams live hardware telemetry to your AIO screen without bloat, heavy background services, or unnecessary system overhead.
+An ultra-lightweight, real-time AIO display utility built in **Rust**. It streams live hardware telemetry to your AIO screen and manages your **RGB lighting** without bloat, heavy background services, or unnecessary system overhead.
 
 ---
 
@@ -9,6 +9,7 @@ An ultra-lightweight, real-time AIO display utility built in **Rust**. It stream
 * **Built in Rust:** Native performance and memory safety with minimal background overhead.
 * **Tiny Footprint:** App size is roughly **3 MB** and uses only **~6–7 MB of RAM** while running in the background.
 * **Minimal Resource Usage:** Relies strictly on a small RAM footprint—no extra background daemons or heavy resource drains.
+* **RGB Controls with Auto-Save:** Built-in RGB lighting controls that automatically save your preferences so you don't have to reconfigure them every time.
 
 ---
 
@@ -25,3 +26,4 @@ Located in the **top-right corner** of the display—note that the dots are **sm
 1. **Run the App:** Launch the utility and let it run in the background with live real-time display updates.
 2. **Switch Between CPU & GPU:** Press **`Alt + F1`** anytime to toggle between **CPU** (blue dot) and **GPU** (red dot) in the top-right corner.
 3. **Toggle Usage Mode:** Press **`Alt + F2`** to show or hide the **white dot** in the top-right corner (keep an eye out since it is small), switching the AIO between **temperature** and **usage** for the currently selected component (CPU or GPU).
+4. **Customize RGB Lighting:** Adjust your RGB settings directly inside the app—your chosen configuration is automatically saved.
